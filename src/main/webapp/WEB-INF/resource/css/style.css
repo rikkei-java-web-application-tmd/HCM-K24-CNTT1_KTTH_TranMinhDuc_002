@@ -1,0 +1,23 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f4f6f9; color: #333; }
+.container { padding: 20px 40px; min-height: 70vh; }
+h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-bottom: 20px; }
+table { width: 100%; border-collapse: collapse; margin-top: 15px; background-color: white; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+th, td { border: 1px solid #ecf0f1; padding: 12px 15px; text-align: left; }
+th { background-color: #f8f9fa; }
+th a { text-decoration: none; color: #2c3e50; font-weight: bold; }
+th a:hover { color: #3498db; }
+tr:hover { background-color: #fdfdfd; }
+button { padding: 10px 18px; background-color: #3498db; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 14px; font-weight: bold; transition: background 0.3s; }
+button:hover { background-color: #2980b9; }
+.btn-secondary { background-color: #95a5a6; }
+.btn-secondary:hover { background-color: #7f8c8d; }
+td a { color: #3498db; text-decoration: none; font-weight: bold; margin-right: 10px; }
+td a.text-danger { color: #e74c3c; }
+form p { margin-bottom: 18px; }
+label { font-weight: 600; display: inline-block; margin-bottom: 6px; color: #34495e; }
+input[type="text"], input[type="number"], select { padding: 10px; width: 100%; max-width: 450px; border: 1px solid #bdc3c7; border-radius: 4px; box-sizing: border-box; }
+.text-danger { color: #e74c3c; font-size: 0.85em; margin-top: 6px; display: block; font-style: italic; }
+.pagination { margin-top: 25px; display: flex; align-items: center; gap: 5px; }
+.pagination a { padding: 8px 16px; border: 1px solid #ecf0f1; text-decoration: none; color: #3498db; border-radius: 4px; background-color: white; transition: 0.2s; }
+.pagination a:hover { background-color: #f4f6f9; }
+.pagination span { padding: 8px 16px; font-weight: bold; color: #2c3e50; }

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{layout/main :: layout(~{::div.main-content})}">
+<body>
+<div class="main-content">
+    <h2 th:text="${customer.id == null ? 'Thêm Mới Khách Hàng' : 'Cập Nhật Khách Hàng'}"></h2>
+
+    <form th:action="@{/customers/save}" th:object="${customer}" method="post" style="background: white; padding: 25px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+        <input type="hidden" th:field="*{id}">
+
+        <p>
+            <label>Họ và Tên:</label><br>
+            <input type="text" th:field="*{fullName}">
+            <span class="text-danger" th:if="${#fields.hasErrors('fullName')}" th:errors="*{fullName}"></span>
+        </p>
+        <p>
+            <label>Số điện thoại:</label><br>
+            <input type="text" th:field="*{phone}" placeholder="VD: 0987654321">
+            <span class="text-danger" th:if="${#fields.hasErrors('phone')}" th:errors="*{phone}"></span>
+        </p>
+        <p>
+            <label>Email liên hệ:</label><br>
+            <input type="text" th:field="*{email}">
+            <span class="text-danger" th:if="${#fields.hasErrors('email')}" th:errors="*{email}"></span>
+        </p>
+        <p>
+            <label>Địa chỉ:</label><br>
+            <input type="text" th:field="*{address}">
+            <span class="text-danger" th:if="${#fields.hasErrors('address')}" th:errors="*{address}"></span>
+        </p>
+        <p>
+            <label>Loại khách hàng:</label><br>
+            <select th:field="*{customerType}">
+                <option value="">-- Chọn loại --</option>
+                <option value="Thường">Thường</option>
+                <option value="Bạc">Bạc</option>
+                <option value="Vàng">Vàng</option>
+                <option value="Bạch kim">Bạch kim</option>
+            </select>
+            <span class="text-danger" th:if="${#fields.hasErrors('customerType')}" th:errors="*{customerType}"></span>
+        </p>
+        <p>
+            <label>Điểm tích lũy:</label><br>
+            <input type="number" th:field="*{loyaltyPoints}">
+            <span class="text-danger" th:if="${#fields.hasErrors('loyaltyPoints')}" th:errors="*{loyaltyPoints}"></span>
+        </p>
+        <div style="margin-top: 25px;">
+            <button type="submit">Lưu Thông Tin</button>
+            <a th:href="@{/customers}"><button type="button" class="btn-secondary" style="margin-left: 10px;">Quay lại</button></a>
+        </div>
+    </form>
+</div>
+</body>
+</html>
